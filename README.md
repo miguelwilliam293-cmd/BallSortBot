@@ -1,5 +1,6 @@
-# Ball Sort Assistente V2
-Versão Android sem serviço de acessibilidade, sem captura automática da tela, sem sobreposição e sem permissões de rede ou armazenamento. Seleciona somente a imagem escolhida no seletor do Android, reconhece as cores do layout de referência (8 tubos, 6 cores) e calcula uma sequência de jogadas. Mostra um tabuleiro numerado e a simulação passo a passo. As jogadas no jogo real são manuais. Se o jogo move várias bolas iguais por toque, ative a opção de grupo. Use apenas conforme as regras do jogo.
-
+# Ball Sort Assistente V3
+Aplicativo Android que calcula soluções a partir de uma imagem escolhida pelo usuário. Reconhece o layout de referência (8 tubos, 6 cores) e mostra uma simulação automática ou manual dentro do aplicativo. Não controla outros aplicativos; as jogadas no jogo externo são manuais. Não usa acessibilidade, captura automática, sobreposição, internet ou permissões de armazenamento.
 ## APK
-Abra Actions e escolha a compilação mais recente. Quando terminar com sucesso, baixe BallSortBot-V2-APK, extraia app-debug.apk e instale mantendo Play Protect ativo. A V2 não foi testada em dispositivo real.
+Abra Actions, selecione a compilação mais recente e, após sucesso, baixe BallSortBot-V3-APK. A compilação verifica o algoritmo e se o APK declara permissões. Mantenha o Play Protect ativo. Não há garantia de aprovação pelo Google.
+## Privacidade e revisão
+Consulte [PRIVACIDADE.md](PRIVACIDADE.md). O código não representa uma aprovação do Google; caso a V3 seja bloqueada indevidamente, siga a orientação oficial: https://developers.google.com/android/play-protect/warning-dev-guidance?hl=pt-BR

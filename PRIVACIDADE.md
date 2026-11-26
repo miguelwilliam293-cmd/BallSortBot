@@ -1,0 +1,2 @@
+# Privacidade e escopo da versão 3
+O usuário seleciona voluntariamente uma imagem por meio do seletor do Android. O aplicativo processa a imagem em memória local para identificar as cores. Não contém serviço de acessibilidade, coleta em segundo plano, controle de aplicativos externos, SDK de publicidade, contas ou código de transmissão de dados. Não solicita acesso geral às fotos nem declara permissões de rede. A solução e a simulação ficam dentro do aplicativo. A simulação é interrompida quando a atividade sai da tela. O aplicativo não foi submetido à revisão do Google.
