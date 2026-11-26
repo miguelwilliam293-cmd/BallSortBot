@@ -1,9 +1,5 @@
-# Ball Sort Bot Android V1
+# Ball Sort Assistente V2
+Versão Android sem serviço de acessibilidade, sem captura automática da tela, sem sobreposição e sem permissões de rede ou armazenamento. Seleciona somente a imagem escolhida no seletor do Android, reconhece as cores do layout de referência (8 tubos, 6 cores) e calcula uma sequência de jogadas. Mostra um tabuleiro numerado e a simulação passo a passo. As jogadas no jogo real são manuais. Se o jogo move várias bolas iguais por toque, ative a opção de grupo. Use apenas conforme as regras do jogo.
 
-Protótipo Android 11+ para um tabuleiro de 8 tubos, 6 cores, 4 bolas por cor. Funciona localmente, sem rede. O serviço de acessibilidade captura a tela e toca somente durante uma sessão iniciada manualmente; interrompe se o aplicativo ou o tabuleiro mudar de forma inesperada. Não coleta nem envia imagens. Use apenas se o jogo permitir automação, sem anúncios ou recompensas.
-
-## Compilação
-Abra Actions, selecione Compilar APK Android e execute Run workflow. Após sucesso, baixe o artefato BallSortBot-APK e extraia app-debug.apk.
-
-## Uso
-Ative o serviço de acessibilidade, inicie uma sessão e volte ao jogo em 10 segundos. O botão PARAR interrompe a sessão. Abra a próxima fase manualmente. O reconhecimento usa posições e cores fixas do layout de referência. Ainda não testado no dispositivo real.
+## APK
+Abra Actions e escolha a compilação mais recente. Quando terminar com sucesso, baixe BallSortBot-V2-APK, extraia app-debug.apk e instale mantendo Play Protect ativo. A V2 não foi testada em dispositivo real.
